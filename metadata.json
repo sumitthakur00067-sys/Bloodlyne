@@ -1,0 +1,6 @@
+{
+  "name": "BLOODLYNE",
+  "description": "Complete fitness RPG where you level up your real-life body like an MMORPG character. Features cyberpunk dark-red game UI, quests, guilds, weekly raid bosses, an AI coach, and AI-powered meal scanner.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
